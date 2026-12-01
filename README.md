@@ -7,10 +7,30 @@ This project covers the basics of supervised learning using two popular algorith
 📍 **1. K-Nearest Neighbors (KNN)**
 - KNN Classifier: Classifies data points by looking at the majority class among its closest neighbors.
 - KNN Regressor: Predicts numeric values by averaging the values of nearby data points.
+- Project Links - [kNN-Classifier](kNN_classifier.ipynb) and [kNN-Regressor](kNN_regressor.ipynb)
 
 📍 **2. Linear Regression**
 - Simple Linear Regression: Predicts salary based on years of experience using the Salary_data.csv dataset. One input feature ➡️ One output.
 - Multiple Linear Regression: Predicts company profit based on R&D, marketing, and administration costs using 50_Startups.csv. Multiple inputs ➡️ One output.
+- Project Links - [Simple Linear Regression](simple_linear_regression.ipynb) and [Multiple Linear Regression](mulitple_linear_regression.ipynb)
+
+📍 **3. Food Delivery Time Estimation (Decision Tree and Random Forest Regression)**
+- Predict food delivery duration (in minutes) based on order details, traffic, distance, and weather conditions.
+- Cleaned corrupted target entries, imputed missing values using medians/modes, one-hot encoded categorical variables, and trained Decision Tree and Random Forest regressors.
+- Random Forest (`MAE = 2.35 mins`, `R² = 0.962`) outperformed a single Decision Tree, confirming that Traffic Level and Distance are the dominant drivers of delivery time.
+- Project Link - [DT and RF Regression](food-delivery-time-decision-tree-regression.ipynb)
+
+📍 **4. Online Shopping Intent Prediction (Decision Tree and Random Forest Classification)**
+- Predict whether an online shopping session results in a purchase (`Revenue`: True/False) based on user browsing behavior.
+- One-hot encoded categorical session features and experimented with baseline Decision Trees, Random Forests, balanced class weights, and probability threshold tuning to handle class imbalance.
+- Existing behavioral features capture the primary predictive signal. Because buyer and non-buyer behaviors overlap significantly, class weighting and threshold tuning primarily redistribute precision/recall trade-offs rather than reducing overall error.
+- Project Link - [DT and RF Classification](shopping-intent-decision-tree-classification.ipynb)
+
+📍 **5. Categorical Encoding Comparison: Ordinal vs. One-Hot Encoding**
+- Evaluate how `OrdinalEncoder` vs. `OneHotEncoder` impacts model metrics, assumptions, and feature interpretability in tree-based regression.
+- Built two `DecisionTreeRegressor` pipelines alternating between ordinal and one-hot encoding on the `Weather` feature while keeping other preprocessing steps identical.
+- Predictive metrics changed only marginally because Distance and Preparation Time dominate predictions, though One-Hot Encoding avoided false numerical ordering and produced clearer feature importances.
+- Project Link - [Encodings](encodings-one-hot-and-ordinal.ipynb)
 
 📍 **Some more algorithms coming up!**
 

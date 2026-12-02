@@ -14,19 +14,31 @@ This project covers the basics of supervised learning using two popular algorith
 - Multiple Linear Regression: Predicts company profit based on R&D, marketing, and administration costs using 50_Startups.csv. Multiple inputs ➡️ One output.
 - Project Links - [Simple Linear Regression](simple_linear_regression.ipynb) and [Multiple Linear Regression](mulitple_linear_regression.ipynb)
 
-📍 **3. Food Delivery Time Estimation (Decision Tree and Random Forest Regression)**
+📍 **3. Logistic Regression**
+- Binary logistic regression:
+  - Uses the Breast Cancer dataset with a 70/30 stratified split
+  - Evaluates predictions with accuracy (~94.15%), confusion matrix, and classification report
+- Multi-class logistic regression:
+  - Uses the Iris dataset with a 70/30 stratified split
+  - Compares One-vs-Rest (~91.11% accuracy) and multinomial (~93.33% accuracy) models
+- Predictions:
+  - Computes a weighted feature sum plus bias
+  - Converts scores into probabilities using sigmoid (binary) or softmax (multi-class)
+- Project Link - [Logistic Regression](logistic-regression.ipynb)
+
+📍 **4. Food Delivery Time Estimation (Decision Tree and Random Forest Regression)**
 - Predict food delivery duration (in minutes) based on order details, traffic, distance, and weather conditions.
 - Cleaned corrupted target entries, imputed missing values using medians/modes, one-hot encoded categorical variables, and trained Decision Tree and Random Forest regressors.
 - Random Forest (`MAE = 2.35 mins`, `R² = 0.962`) outperformed a single Decision Tree, confirming that Traffic Level and Distance are the dominant drivers of delivery time.
 - Project Link - [DT and RF Regression](food-delivery-time-decision-tree-regression.ipynb)
 
-📍 **4. Online Shopping Intent Prediction (Decision Tree and Random Forest Classification)**
+📍 **5. Online Shopping Intent Prediction (Decision Tree and Random Forest Classification)**
 - Predict whether an online shopping session results in a purchase (`Revenue`: True/False) based on user browsing behavior.
 - One-hot encoded categorical session features and experimented with baseline Decision Trees, Random Forests, balanced class weights, and probability threshold tuning to handle class imbalance.
 - Existing behavioral features capture the primary predictive signal. Because buyer and non-buyer behaviors overlap significantly, class weighting and threshold tuning primarily redistribute precision/recall trade-offs rather than reducing overall error.
 - Project Link - [DT and RF Classification](shopping-intent-decision-tree-classification.ipynb)
 
-📍 **5. Categorical Encoding Comparison: Ordinal vs. One-Hot Encoding**
+📍 **6. Categorical Encoding Comparison: Ordinal vs. One-Hot Encoding**
 - Evaluate how `OrdinalEncoder` vs. `OneHotEncoder` impacts model metrics, assumptions, and feature interpretability in tree-based regression.
 - Built two `DecisionTreeRegressor` pipelines alternating between ordinal and one-hot encoding on the `Weather` feature while keeping other preprocessing steps identical.
 - Predictive metrics changed only marginally because Distance and Preparation Time dominate predictions, though One-Hot Encoding avoided false numerical ordering and produced clearer feature importances.

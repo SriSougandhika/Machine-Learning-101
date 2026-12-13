@@ -50,6 +50,12 @@ This project covers some popular and basic machine learning algorithms:
 - **Key Retail Takeaway:** **Whole milk** is the top store staple (in 25% of carts), while fresh produce combinations (like *citrus fruit + vegetables $\rightarrow$ root vegetables*) offer the strongest cross-selling potential (**3.3x lift**).
 - Project Link - [Association Rule Mining](associate-rule-mining.ipynb)
 
+📍 **8. The Curse of Dimensionality, PCA and Cover's Theorem**
+- **Curse of Dimensionality:** How high dimensions cause distance concentration and hurt $k$-NN.
+- **PCA:** How projecting to lower dimensions reduces noise and highlights variance trade-offs.
+- **Cover's Theorem:** How lifting data nonlinearly into higher dimensions enables linear separation, including a 3D moons plane plot.
+- Project Link - [Curse of Dimensionality](curse-of-dimensionality-and-pca.ipynb)
+
 📍 **Some more algorithms coming up!**
 
 ## Requirements

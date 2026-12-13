@@ -2,7 +2,7 @@
 Welcome to my Machine Learning 101 project! 🎯 This repo is a beginner-friendly introduction to some core machine learning algorithms. I implemented both regression and classification models using simple real-world datasets.
 
 ## What’s Inside?
-This project covers the basics of supervised learning using two popular algorithms:
+This project covers some popular and basic machine learning algorithms:
 
 📍 **1. K-Nearest Neighbors (KNN)**
 - KNN Classifier: Classifies data points by looking at the majority class among its closest neighbors.
@@ -43,6 +43,12 @@ This project covers the basics of supervised learning using two popular algorith
 - Built two `DecisionTreeRegressor` pipelines alternating between ordinal and one-hot encoding on the `Weather` feature while keeping other preprocessing steps identical.
 - Predictive metrics changed only marginally because Distance and Preparation Time dominate predictions, though One-Hot Encoding avoided false numerical ordering and produced clearer feature importances.
 - Project Link - [Encodings](encodings-one-hot-and-ordinal.ipynb)
+
+📍 **7. Association Rule Mining**
+- **Pattern Discovery:** Analyzed **9,835 grocery transactions** across **169 items**, uncovering **231 strong shopping rules** using Apriori, FP-Growth, and ECLAT.
+- **Best Algorithm:** All three algorithms found identical patterns, with **ECLAT** running fastest (**0.06s**) by matching vertical item receipt lists.
+- **Key Retail Takeaway:** **Whole milk** is the top store staple (in 25% of carts), while fresh produce combinations (like *citrus fruit + vegetables $\rightarrow$ root vegetables*) offer the strongest cross-selling potential (**3.3x lift**).
+- Project Link - [Association Rule Mining](associate-rule-mining.ipynb)
 
 📍 **Some more algorithms coming up!**
 

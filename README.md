@@ -60,6 +60,7 @@ Make sure to have these:
 - pandas  
 - matplotlib  
 - scikit-learn
+- seaborn (sns)
 
 ## 🙌 Credits
 Project by Sri – an aspiring Data Scientist exploring AI in creative ways!

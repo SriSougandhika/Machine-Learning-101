@@ -56,6 +56,16 @@ This project covers some popular and basic machine learning algorithms:
 - **Cover's Theorem:** How lifting data nonlinearly into higher dimensions enables linear separation, including a 3D moons plane plot.
 - Project Link - [Curse of Dimensionality](curse-of-dimensionality-and-pca.ipynb)
 
+📍 **9. Hierarchical Clustering**
+- **Agglomerative Clustering**: Builds nested clusters bottom-up from individual data points with dendrogram cuts and cluster profiling.
+- **Divisive & Linkage Comparison**: Explores top-down splitting and compares `ward`, `complete`, `average`, and `single` linkages with silhouette scores.
+- Project Links - [Hierarchical-Clustering](hierarchical-clustering.ipynb)
+
+📍 **10. K-Means Clustering**
+- **Classic & K-Means++**: Demonstrates centroid-based partitioning, `k` selection via elbow/silhouette curves, and initialization stability across seeds.
+- **Mini-Batch K-Means**: Compares batched centroid updates against K-Means++ on inertia, silhouette score, runtime, and cluster overlap.
+- Project Links - [K-Means-Clustering](k-means-clustering.ipynb)
+
 📍 **Some more algorithms coming up!**
 
 ## Requirements

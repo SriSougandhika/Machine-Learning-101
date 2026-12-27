@@ -66,6 +66,12 @@ This project covers some popular and basic machine learning algorithms:
 - **Mini-Batch K-Means**: Compares batched centroid updates against K-Means++ on inertia, silhouette score, runtime, and cluster overlap.
 - Project Links - [K-Means Clustering](k-means-clustering.ipynb)
 
+📍 **11. Cross-Validation Techniques**
+- K-Fold & Stratified K-Fold: Splits data into $k$ folds to evaluate generalization, with Stratified K-Fold preserving target class ratios across folds.
+- Hold-Out, LOOCV & Shuffle Split: Covers single train/validation splits, leave-one-out evaluation, and repeated random split draws inside leak-free pipelines.
+- Project Links - [Cross-Validation](cross_validation.ipynb)
+- Understanding guide to all cross validations - [Help_Illustration](cvs_guide.png)
+
 📍 **Some more algorithms coming up!**
 
 ## Requirements

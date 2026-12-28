@@ -91,3 +91,4 @@ Make sure to have these:
 
 ## 🙌 Credits
 Project by Sri – an aspiring Data Scientist exploring AI in creative ways!
+These notebooks are not written entirely by me. I took help from AI to learn and see how code applies various machine learning concepts. This collection is entirely for learning purpose and not for any promotion. 

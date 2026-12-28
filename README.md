@@ -72,6 +72,11 @@ This project covers some popular and basic machine learning algorithms:
 - Project Links - [Cross-Validation](cross_validation.ipynb)
 - Understanding guide to all cross validations - [Help_Illustration](cvs_guide.png)
 
+📍 **12. Regularization Techniques**
+- L1 (Lasso) & L2 (Ridge): Shrinks linear model weights to curb overfitting, with L1 enforcing feature sparsity and L2 stabilizing collinear features.
+- Elastic Net: Combines L1 and L2 penalties inside leak-free pipelines with CV-tuned regularization strength and `l1_ratio`.
+- Project Links - [Regularization](regularization.ipynb)
+
 📍 **Some more algorithms coming up!**
 
 ## Requirements

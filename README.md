@@ -83,6 +83,12 @@ This project covers some popular and basic machine learning algorithms:
 - Project Links - [Support Vector Machines](Notebooks/support_vector_machines.ipynb)
 - Understanding SVMs through illustrations - [SVC](Resources/svc.png) and [SVR](Resources/svr.png)
 
+📍 14. Naive Bayes Classification
+- Gaussian, Multinomial & Bernoulli NB: Models continuous normal likelihoods (`GaussianNB`), non-negative count frequencies (`MultinomialNB`), and binary feature presence (`BernoulliNB`) with Laplace-smoothed `alpha` tuning inside leak-free pipelines.
+- Binary & Multiclass Workflows: Benchmarks binary classification (ROC-AUC, confusion matrices) and multiclass topic classification (macro F1, per-class precision/recall) across shared train/test splits.
+- Project Links - [Naive Bayes](Notebooks/naive_bayes.ipynb)
+- Understanding Naive Bayes through illustrations - [Multiclass NB](Resources/multiclass_naive_bayes.png) and [Gaussian NB](Resources/gaussian_naive_bayes.png)
+
 📍 **Some more algorithms coming up!**
 
 ## Requirements

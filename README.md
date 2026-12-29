@@ -77,6 +77,12 @@ This project covers some popular and basic machine learning algorithms:
 - Elastic Net: Combines L1 and L2 penalties inside leak-free pipelines with CV-tuned regularization strength and `l1_ratio`.
 - Project Links - [Regularization](regularization.ipynb)
 
+📍 13. Support Vector Machines (SVM)
+- SVC (Classification): Finds the optimal maximum-margin hyperplane separating classes using leak-free `StandardScaler` pipelines and CV-tuned `C`, `kernel` (Linear/RBF), and `gamma`.
+- SVR (Regression): Fits continuous targets within an $\epsilon$-insensitive tube where only boundary-violating support vectors incur loss, tuned via `GridSearchCV` for `C`, `epsilon`, and `gamma`.
+- Project Links - [Support Vector Machines](support_vector_machines.ipynb)
+- Understanding SVMs through illustrations - [SVC](svc.png) and [SVR](svr.png)
+
 📍 **Some more algorithms coming up!**
 
 ## Requirements
